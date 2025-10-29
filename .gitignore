@@ -1,0 +1,51 @@
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio generated files
+.vs/
+*.vscode/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Docker
+docker-compose.override.yml
+
+# Publish output
+publish/
+out/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.cache
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Secrets and local settings
+appsettings.Development.json
+appsettings.Local.json
+
+# Rider / JetBrains IDE
+.idea/
+
+# Misc
+Thumbs.db
+Desktop.ini
